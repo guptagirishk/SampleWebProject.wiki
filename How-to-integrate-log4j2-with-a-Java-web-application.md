@@ -35,7 +35,8 @@ Notice the fileName which refers to the file in which logs would be written. Mak
 
 ### Configuration in web.xml (not mandatory, but can be useful)
 Add the following in web.xml file
-```<context-param>
+```
+<context-param>
         <param-name>log4jConfiguration</param-name>
         <param-value>/WEB-INF/classes/log4j2.xml</param-value>
     </context-param>
